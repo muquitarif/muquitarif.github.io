@@ -21,6 +21,21 @@
   "github": "#",
   "gallery": ["https://i.ibb.co/LXqtz3KF/low-power-motion-sensor.jpg", "https://i.ibb.co/SwVTG7pL/low-power-motion-sensor-2.jpg"]
 },
+
+  {
+  "id": "3d-printer-custom-pcb",
+  "title": "3D Printer Custom PCB",
+  "category": "Embedded Systems",
+  "shortDesc": "Multifunctional 3D printer automation and control PCB.",
+  "fullDescription": "Custom-designed PCB for 3D printer automation featuring RGB LED control, servo control, PTC heater control, and fan speed management. Integrated Wi-Fi, BLE, CAN, UART, and I2C interfaces provide flexible wireless connectivity, communication, and hardware expansion.",
+  "thumbnail": "https://i.ibb.co/VWCbF1xC/3d-printer-controller.jpg",
+  "technologies": ["ESP32", "Wi-Fi", "BLE", "CAN", "UART", "I2C", "RGB LED Control", "Servo Control", "PTC Heater", "Fan Control"],
+  "github": "#",
+  "gallery": [
+    "https://i.ibb.co/VWCbF1xC/3d-printer-controller.jpg",
+    "https://i.ibb.co/1GczPXyL/3dp-pcb-bac.jpg"
+  ]
+},
   {
     "id": "water-control-pcb",
     "title": "Smart Aquarium Water Control PCB",
