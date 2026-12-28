@@ -11,6 +11,17 @@
     "gallery": ["https://i.ibb.co/twk7Ttkx/rgbled-w.jpg", "https://i.ibb.co/4gFHJDPF/rgbled-pcb.png"]
   },
   {
+  "id": "motion-tracking-sensor-pcb",
+  "title": "Motion Tracking Sensor PCB",
+  "category": "Embedded Systems",
+  "shortDesc": "Ultra-low-power wireless motion tracking and data logging sensor.",
+  "fullDescription": "Custom low-power motion tracking PCB featuring a Nordic nRF52 SoC, a 3-axis accelerometer, and 1 Gbit (1024 Mbit) Winbond SPI Flash for up to 30 days of motion data storage. The design incorporates coin cell battery power and an integrated PCB trace antenna for wireless connectivity, enabling compact and energy-efficient motion monitoring.",
+  "thumbnail": "https://i.ibb.co/bgQQMbQw/motion-sensor.jpg",
+  "technologies": ["Nordic nRF52", "BLE", "3-Axis Accelerometer", "SPI Flash", "Winbond", "Low-Power Design", "PCB Trace Antenna"],
+  "github": "#",
+  "gallery": ["https://i.ibb.co/LXqtz3KF/low-power-motion-sensor.jpg", "https://i.ibb.co/SwVTG7pL/low-power-motion-sensor-2.jpg"]
+},
+  {
     "id": "water-control-pcb",
     "title": "Smart Aquarium Water Control PCB",
     "category": "Embedded Systems",
