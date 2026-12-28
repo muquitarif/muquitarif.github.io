@@ -30,7 +30,7 @@
   "thumbnail": "https://i.ibb.co/K1J2nWD/enclosure.jpg",
   "technologies": ["3D Enclosure Design", "PCB Case Design"],
   "github": "#",
-  "gallery": ["https://i.ibb.co/K1J2nWD/enclosure.jpg, https://i.ibb.co/JjGbGhwm/enclosure2.jpg"]
+  "gallery": ["https://i.ibb.co/K1J2nWD/enclosure.jpg", "https://i.ibb.co/JjGbGhwm/enclosure2.jpg"]
 },
 {
   "id": "peripheral-breakout-boards",
